@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+  width: 100%;
+}
+.clip-path{
+
+    clip-path: polygon(64% 0, 100% 0%, 100% 99%, 42% 100%);
+}
+#iphone{
+    background-image: url(./bgText.webp);
+    background-size: cover;
+    background-position: center;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    /* text-shadow: 2px 2px 4px rgba(0,0,0,0.6); */
+}

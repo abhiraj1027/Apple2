@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+<body class="bg-[#f4f4f7]">
+    <div id="main" class="lg:px-64 lg:py-9 p-4 ">
+        <div id="nav" class="lg:flex lg:items-center lg:justify-around lg:rounded-full lg:bg-white/30 lg:backdrop-blur-md lg:shadow-xl flex items-center justify-between">
+            <img class="h-10 " src="./logo.png" alt="" />
+            <div id="links" class="lg:flex gap-8 lg:text-sm lg:font-normal  hidden lg:block lg:gap-8 ">
+                <a class="lg:capitalize hover:text-[#E97D42] transition duration-400" href="">store</a>
+                <a class="hover:text-[#E97D42] transition duration-400" href="">iPhone</a>
+                <a class="lg:capitalize hover:text-[#E97D42] transition duration-400" href="">acessories</a>
+                <a class="lg:capitalize hover:text-[#E97D42] transition duration-400" href="">entertainment</a>
+                <a class="lg:capitalize hover:text-[#E97D42] transition duration-400" href="">support</a>
+            </div class="lg:capitalize">
+            <div id="search" class="flex gap-2 items-center">
+                <label class="flex gap-2 items-center bg-gray-200 rounded-full px-2 py-1 cursor-text">
+                    <input  type="search" name="search" placeholder="search" class="flex-grow   bg-transparent outline-none" />
+                    <i style="color:#E97D42" class="ri-search-line text-xl"></i>
+                </label>
+            </div>
+            <img class="h-7 hover:cursor-pointer" src="./cart.png" alt="" />
+        </div>
+        
+    </div>
+
+        <div class="h-screen flex">
+            <h1 id="iphone" class="lg:absolute absolute top-[40%] left-[30%] text-[8vw] lg:top-[12%] lg:left-[8%] font-bold border-b-2">iPhone 17 <span class="text-[3vw] ">Pro</span></h1>
+            <h1 class="absolute lg:top-[35%] lg:left-[8%] lg:w-auto top-[48%] w-[75%] left-[8.5%] text-sm font-medium text-center text-slate-500">A19 Pro | 6.3-inch Super Retina XDR display | 12 GB |  256 GB | iOS 26</h1>
+            <p class="absolute lg:w-1/3 lg:left-[24.7%] lg:top-[40%] lg:-translate-x-1/2 text-sm font-medium lg:leading-relaxed text-slate-600 left-10% text-center top-[54%]">The innovative design for iPhone 17 Pro delivers exceptional durability, breakthrough battery life, and unlocks the extraordinary power of the A19 Pro chip.</p>
+            <a class="absolute lg:left-[8.5%] lg:top-[55%] top-[75%] left-[8.5%] px-[34vw] lg:px-6 py-1 bg-[#E97D42] text-white border-2 border-white rounded-full hover:bg-white hover:text-[#E97D42] hover:border-[#E97D42] transition duration-400" href="./model.html">View3D</a>
+            <button class="lg:px-6 px-[33vw] py-1 absolute bg-white left-[8.5%] top-[85%] text-[#E97D42] rounded-full lg:left-[18%] lg:top-[55%] border-2 border-[#E97D42] hover:bg-[#E97D42] hover:text-white hover:border-white transition duration-400">Buy Now</button>
+            <div id="img" class="lg:w-full lg:h-1/2 lg:bg-white lg:shadow-xl clip-path lg:block hidden flex ">
+                
+                <div class="h-[100%] w-1/2  ml-auto">
+                    <img class="w-full h-full object-contain  " src="./iphones.png" alt="" />
+                </div>
+                
+            </div>
+        </div>
+        <div class=" absolute top-[15%] bg-black lg:hidden ">
+            <div id="img" class="w-full lg:hidden ">
+                <img class="object-contain " src="./iphones.png" alt="" />
+            </div>
+            
+        </div>
+        <img class="absolute lg:bottom-0 lg:left-[2%] lg:w-[25.87%]" src="./bottom1.png" alt="">
+        <img class="absolute lg:bottom-0 lg:w-[25%]   lg:left-[25%]" src="./bottom2.png" alt="">
+        <img class="absolute lg:bottom-0 lg:w-[28.7%] lg:left-[50%]" src="./bottom3.png" alt="">
+        <img class="absolute lg:bottom-0 lg:w-[22.7%] lg:left-[75%]" src="./bottom4.png" alt="">
+    </body>
+</html>

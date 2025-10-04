@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+      }
+      #threeD {
+        height: 60vh;
+        width: 100vw;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="nav" class="lg:flex lg:items-center lg:justify-around lg:rounded-full lg:bg-white/30 lg:backdrop-blur-md lg:shadow-xl flex items-center justify-between">
+            <img class="h-10 " src="./logo.png" alt="" />
+            <div id="links" class="lg:flex gap-8 lg:text-sm lg:font-normal  hidden lg:block lg:gap-8 ">
+                <a class="lg:capitalize" href="">store</a>
+                <a  href="">iPhone</a>
+                <a class="lg:capitalize" href="">acessories</a>
+                <a class="lg:capitalize" href="">entertainment</a>
+                <a class="lg:capitalize" href="">support</a>
+            </div class="lg:capitalize">
+            <div id="search" class="flex gap-2 items-center">
+                <label class="flex gap-2 items-center bg-gray-200 rounded-full px-2 py-1 cursor-text">
+                    <input type="search" name="search" placeholder="search" class="flex-grow bg-transparent outline-none" />
+                    <i class="ri-search-line text-xl"></i>
+                </label>
+            </div>
+            <img class="h-7" src="./cart.png" alt="" />
+        </div>
+
+        <div class="px-4 py-2 bg-black text-white text-center">
+            <h1 class="text-2xl font-bold">iPhone 17 Pro</h1>
+            <p class="text-sm mt-2">A19 Pro | 6.3-inch Super Retina XDR display | 12 GB |  256 GB | iOS 26</p>
+            <p class="text-sm mt-2 uppercase text-[#E97D42] font-bold">Cosmic Orange</p>
+    <model-viewer
+      id="threeD"
+      camera-controls
+      disable-zoom
+      auto-rotate
+      auto-rotate-delay="0"
+      rotation-per-second="20deg"
+      interaction-prompt="none"
+      shadow-intensity="1"
+      src="./iphone_17_pro_max_model.glb"
+      class="h-full w-full mt-10"
+    ></model-viewer>
+          <div class="flex justify-center gap-8 mt-6 mb-10">
+          <a class="px-6 py-1 bg-white text-[#E97D42] rounded-full border-2 border-[#E97D42] hover:bg-[#E97D42] hover:text-white hover:border-white transition duration-400 " href="./index.html"> < Back</a>
+          <button class="px-6 py-1 bg-[#E97D42] text-white rounded-full border-1 border-white hover:bg-white hover:text-[#E97D42] hover:border-[#E97D42] transition duration-400">Buy Now</button>
+          </div>
+        </div>
+        
+    <script
+      type="module"
+      src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"
+    ></script>
+  </body>
+</html>
